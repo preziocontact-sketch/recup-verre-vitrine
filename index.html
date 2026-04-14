@@ -9,19 +9,17 @@
     html { scroll-behavior: smooth; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #fff; color: #1a1a1a; }
 
-    /* NAV */
     nav { position: sticky; top: 0; z-index: 100; background: #fff; border-bottom: 1px solid #d6e4f0; padding: 0 5%; display: flex; align-items: center; justify-content: space-between; height: 64px; }
     .nav-logo { font-weight: 800; font-size: 18px; color: #1a5fa8; display: flex; align-items: center; gap: 10px; }
     .nav-logo-icon { width: 36px; height: 36px; background: #1a5fa8; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
     .nav-logo-sub { font-size: 10px; color: #888; font-weight: 500; text-transform: uppercase; letter-spacing: 0.4px; display: block; line-height: 1; margin-top: 2px; }
-    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links { display: flex; align-items: center; gap: 24px; }
     .nav-links a { text-decoration: none; color: #444; font-size: 14px; font-weight: 500; transition: color 0.15s; }
     .nav-links a:hover { color: #1a5fa8; }
     .btn-nav { background: #1a5fa8; color: #fff; border: none; padding: 9px 20px; border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 700; text-decoration: none; transition: background 0.15s; }
     .btn-nav:hover { background: #134d8a; }
 
-    /* HERO */
-    .hero { background: linear-gradient(135deg, #f0f6fb 0%, #e8f4ff 100%); padding: 80px 5% 80px; display: flex; align-items: center; gap: 60px; }
+    .hero { background: linear-gradient(135deg, #f0f6fb 0%, #e8f4ff 100%); padding: 80px 5%; display: flex; align-items: center; gap: 60px; }
     .hero-text { flex: 1; max-width: 560px; }
     .hero-badge { display: inline-block; background: #d6e4f0; color: #1a5fa8; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
     .hero h1 { font-size: clamp(28px, 5vw, 48px); font-weight: 900; line-height: 1.15; margin-bottom: 20px; color: #0d1a2e; }
@@ -36,7 +34,6 @@
     .hero-box { width: 200px; height: 200px; background: #1a5fa8; border-radius: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; box-shadow: 0 20px 60px rgba(26,95,168,0.25); }
     .hero-box-label { color: #e8f1fb; font-size: 13px; font-weight: 600; text-align: center; line-height: 1.4; }
 
-    /* HOW IT WORKS */
     section { padding: 72px 5%; }
     .section-label { font-size: 12px; font-weight: 700; color: #1a5fa8; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 10px; }
     .section-title { font-size: clamp(22px, 4vw, 36px); font-weight: 800; margin-bottom: 48px; color: #0d1a2e; }
@@ -46,7 +43,6 @@
     .step h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
     .step p { font-size: 14px; color: #555; line-height: 1.6; }
 
-    /* PRICING */
     .pricing-bg { background: #f5f9fd; }
     .pricing-cards { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
     .price-card { background: #fff; border: 2px solid #d6e4f0; border-radius: 16px; padding: 32px 28px; flex: 1; min-width: 240px; max-width: 320px; }
@@ -59,30 +55,65 @@
     .price-features li { font-size: 14px; color: #333; display: flex; align-items: flex-start; gap: 8px; line-height: 1.4; }
     .price-features li::before { content: "✓"; color: #1a5fa8; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
 
-    /* ZONE */
-    .zone-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-    .zone-card { background: #f5f9fd; border: 1px solid #d6e4f0; border-radius: 12px; padding: 20px; }
-    .zone-dot { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px; margin-bottom: 12px; }
+    /* IMPACT */
+    .impact-bg { background: #0d1a2e; color: #fff; }
+    .impact-bg .section-label { color: #7ab8f5; }
+    .impact-bg .section-title { color: #fff; }
+    .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; }
+    .impact-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 28px 20px; text-align: center; }
+    .impact-number { font-size: 42px; font-weight: 900; color: #7ab8f5; line-height: 1; margin-bottom: 6px; }
+    .impact-unit { font-size: 14px; color: #7ab8f5; font-weight: 600; margin-bottom: 10px; }
+    .impact-desc { font-size: 13px; color: #aac4e0; line-height: 1.5; }
+    .impact-note { margin-top: 32px; text-align: center; font-size: 13px; color: #7ab8f5; font-style: italic; }
+
+    /* ZONES MAP */
+    .zones-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+    .zone-map { background: #f0f6fb; border-radius: 20px; padding: 24px; border: 1px solid #d6e4f0; }
+    .map-svg-wrap { width: 100%; aspect-ratio: 1; position: relative; }
+    .zone-list { display: flex; flex-direction: column; gap: 16px; }
+    .zone-item { background: #f5f9fd; border: 1px solid #d6e4f0; border-radius: 12px; padding: 20px; display: flex; align-items: flex-start; gap: 14px; }
+    .zone-dot { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; flex-shrink: 0; }
     .dot-a { background: #d6e4f0; color: #134d8a; }
     .dot-b { background: #e0f0e0; color: #1a6a1a; }
     .dot-c { background: #FAEEDA; color: #633806; }
-    .zone-card h3 { font-size: 14px; font-weight: 700; margin-bottom:4px; }
-    .zone-card p { font-size: 13px; color: #666; }
+    .zone-item h3 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .zone-item p { font-size: 13px; color: #666; line-height: 1.5; }
 
-    /* CTA BOTTOM */
+    /* CONTACT */
+    .contact-bg { background: #f5f9fd; }
+    .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .contact-info h3 { font-size: 20px; font-weight: 800; margin-bottom: 12px; }
+    .contact-info p { font-size: 15px; color: #555; line-height: 1.7; margin-bottom: 24px; }
+    .contact-detail { display: flex; align-items: center; gap: 10px; font-size: 14px; color: #444; margin-bottom: 12px; }
+    .contact-detail-icon { width: 36px; height: 36px; background: #d6e4f0; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-form { background: #fff; border: 1px solid #d6e4f0; border-radius: 16px; padding: 32px; }
+    .form-group { margin-bottom: 16px; }
+    .form-label { font-size: 13px; color: #444; font-weight: 600; display: block; margin-bottom: 6px; }
+    .form-input { width: 100%; border: 1px solid #d6e4f0; border-radius: 8px; padding: 10px 14px; font-size: 14px; color: #1a1a1a; outline: none; transition: border-color 0.15s; font-family: inherit; }
+    .form-input:focus { border-color: #1a5fa8; box-shadow: 0 0 0 3px #d6e4f0; }
+    textarea.form-input { resize: vertical; min-height: 120px; }
+    .form-btn { background: #1a5fa8; color: #fff; border: none; padding: 12px 28px; border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 700; width: 100%; transition: background 0.15s; font-family: inherit; }
+    .form-btn:hover { background: #134d8a; }
+    .form-success { display: none; text-align: center; padding: 20px; color: #1a6a1a; font-weight: 600; }
+
     .cta-bottom { background: #0d1a2e; color: #fff; text-align: center; }
     .cta-bottom h2 { font-size: clamp(22px, 4vw, 36px); font-weight: 800; margin-bottom: 16px; }
     .cta-bottom p { font-size: 16px; color: #aac4e0; margin-bottom: 32px; }
 
-    /* FOOTER */
     footer { background: #0a1520; color: #aaa; text-align: center; padding: 24px 5%; font-size: 13px; }
     footer strong { color: #fff; }
 
+    @media (max-width: 800px) {
+      .zones-layout { grid-template-columns: 1fr; }
+      .contact-layout { grid-template-columns: 1fr; }
+      .zone-map { display: none; }
+    }
     @media (max-width: 700px) {
       .hero { flex-direction: column; text-align: center; padding: 48px 5%; }
       .hero-cta { justify-content: center; }
       .hero-visual { display: none; }
-      .nav-links { gap: 16px; }
+      .nav-links { gap: 12px; }
+      .nav-links a:not(.btn-nav) { display: none; }
     }
   </style>
 </head>
@@ -95,20 +126,17 @@
         <polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/>
       </svg>
     </div>
-    <div>
-      Récup-Verre
-      <span class="nav-logo-sub">Verre Notre Avenir, Trions</span>
-    </div>
+    <div>Récup-Verre<span class="nav-logo-sub">Verre Notre Avenir, Trions</span></div>
   </div>
   <div class="nav-links">
     <a href="#comment">Comment ça marche</a>
-    <a href="#tarifs">Tarifs</a>
+    <a href="#impact">Notre impact</a>
     <a href="#zones">Zones</a>
+    <a href="#contact">Contact</a>
     <a href="#" class="btn-nav">Commander ma caisse</a>
   </div>
 </nav>
 
-<!-- HERO -->
 <section class="hero">
   <div class="hero-text">
     <div class="hero-badge">♻️ Service de collecte de verre</div>
@@ -118,6 +146,7 @@
       <a href="#" class="btn-primary">Commander ma caisse — 15€</a>
       <a href="#comment" class="btn-outline">Comment ça marche ?</a>
     </div>
+    <p style="margin-top:16px;font-size:13px;color:#666;">Caisse 15€ · 1er mois collecte 10€ · puis 15€/mois · Résiliation libre</p>
   </div>
   <div class="hero-visual">
     <div class="hero-box">
@@ -129,7 +158,6 @@
   </div>
 </section>
 
-<!-- COMMENT ÇA MARCHE -->
 <section id="comment">
   <div class="section-label">Le principe</div>
   <div class="section-title">3 étapes, c'est tout.</div>
@@ -137,22 +165,21 @@
     <div class="step">
       <div class="step-num">1</div>
       <h3>Commandez votre caisse</h3>
-      <p>Achetez votre caisse bleue 40L une seule fois pour 15€. Elle vous est livrée sous 48h.</p>
+      <p>Achetez votre caisse bleue 40L une seule fois pour 15€. Elle vous est livrée sous 48h à domicile.</p>
     </div>
     <div class="step">
       <div class="step-num">2</div>
       <h3>Déposez votre verre</h3>
-      <p>Bouteilles, bocaux, pots… tout le verre y va. Rincez et déposez dans la caisse.</p>
+      <p>Bouteilles, bocaux, pots… tout le verre y va. Rincez et déposez dans votre caisse bleue.</p>
     </div>
     <div class="step">
       <div class="step-num">3</div>
       <h3>On vient récupérer</h3>
-      <p>Chaque mois, nous passons dans votre secteur. Vous recevez la date à l'avance.</p>
+      <p>Chaque mois, nous passons dans votre secteur. Vous recevez la date à l'avance par email.</p>
     </div>
   </div>
 </section>
 
-<!-- TARIFS -->
 <section id="tarifs" class="pricing-bg">
   <div class="section-label">Tarifs</div>
   <div class="section-title">Simple et transparent.</div>
@@ -169,55 +196,172 @@
       </ul>
       <a href="#" class="btn-primary" style="display:block;text-align:center;">Commander maintenant</a>
     </div>
-    <div class="price-card">
+    <div class="price-card featured" style="border-color:#1a6a1a;">
       <div class="price-label">Abonnement collecte</div>
-      <div class="price-amount" style="font-size:28px;padding-top:8px;">À venir</div>
-      <div class="price-period">Mensuel · Bientôt disponible</div>
+      <div class="price-amount">10€</div>
+      <div class="price-period">1er mois · puis 15€/mois</div>
       <ul class="price-features">
         <li>1 collecte par mois à domicile</li>
         <li>Date communiquée par secteur</li>
-        <li>Facture mensuelle accessible en ligne</li>
-        <li>Résiliation libre</li>
+        <li>Facture mensuelle en ligne</li>
+        <li>Résiliation libre à tout moment</li>
       </ul>
-      <a href="#" class="btn-outline" style="display:block;text-align:center;pointer-events:none;opacity:0.5;">Bientôt disponible</a>
+      <a href="#" class="btn-primary" style="display:block;text-align:center;background:#1a6a1a;">Démarrer avec la caisse</a>
     </div>
   </div>
+</section>
+
+<!-- IMPACT ÉCOLOGIQUE -->
+<section id="impact" class="impact-bg">
+  <div class="section-label">Pourquoi ça compte</div>
+  <div class="section-title">Notre impact, en chiffres.</div>
+  <div class="impact-grid">
+    <div class="impact-card">
+      <div class="impact-number">100%</div>
+      <div class="impact-unit">recyclable</div>
+      <div class="impact-desc">Le verre se recycle à l'infini sans perte de qualité. C'est le matériau le plus vertueux qui soit.</div>
+    </div>
+    <div class="impact-card">
+      <div class="impact-number">300g</div>
+      <div class="impact-unit">de CO₂ économisé</div>
+      <div class="impact-desc">Par kilo de verre recyclé vs produit à neuf. Chaque caisse collectée fait la différence.</div>
+    </div>
+    <div class="impact-card">
+      <div class="impact-number">40L</div>
+      <div class="impact-unit">par foyer / mois</div>
+      <div class="impact-desc">En moyenne, un foyer produit 3 à 5 kg de verre par mois. Autant ne pas le jeter à la poubelle.</div>
+    </div>
+    <div class="impact-card">
+      <div class="impact-number">0</div>
+      <div class="impact-unit">trajet en voiture</div>
+      <div class="impact-desc">Plus besoin d'aller au conteneur. On vient chez vous — moins de déplacements, moins d'émissions.</div>
+    </div>
+  </div>
+  <p class="impact-note">🌍 En rejoignant Récup-Verre, vous contribuez directement à l'économie circulaire locale.</p>
 </section>
 
 <!-- ZONES -->
 <section id="zones">
   <div class="section-label">Couverture</div>
-  <div class="section-title">Zones desservies.</div>
-  <div class="zone-grid">
-    <div class="zone-card">
-      <div class="zone-dot dot-a">A</div>
-      <h3>Zone A — Nord</h3>
-      <p>Collecte mensuelle · Date à définir</p>
+  <div class="section-title">Zones desservies dans le Tarn-et-Garonne.</div>
+  <div class="zones-layout">
+    <div class="zone-list">
+      <div class="zone-item">
+        <div class="zone-dot dot-a">A</div>
+        <div>
+          <h3>Zone A — Cayrac</h3>
+          <p>Collecte 1x par mois · Date communiquée en fin de mois par email</p>
+        </div>
+      </div>
+      <div class="zone-item">
+        <div class="zone-dot dot-b">B</div>
+        <div>
+          <h3>Zone B — Réalville · Albias</h3>
+          <p>Collecte 1x par mois · Date communiquée en fin de mois par email</p>
+        </div>
+      </div>
+      <div class="zone-item">
+        <div class="zone-dot dot-c">C</div>
+        <div>
+          <h3>Zone C — Caussade</h3>
+          <p>Collecte 1x par mois · Date communiquée en fin de mois par email</p>
+        </div>
+      </div>
+      <p style="font-size:13px;color:#888;margin-top:8px;">Vous ne savez pas dans quelle zone vous êtes ? <a href="#contact" style="color:#1a5fa8;font-weight:600;">Contactez-nous</a></p>
     </div>
-    <div class="zone-card">
-      <div class="zone-dot dot-b">B</div>
-      <h3>Zone B — Centre</h3>
-      <p>Collecte mensuelle · Date à définir</p>
-    </div>
-    <div class="zone-card">
-      <div class="zone-dot dot-c">C</div>
-      <h3>Zone C — Sud</h3>
-      <p>Collecte mensuelle · Date à définir</p>
+    <div class="zone-map">
+      <svg viewBox="0 0 300 320" style="width:100%;border-radius:12px;" xmlns="http://www.w3.org/2000/svg">
+        <rect width="300" height="320" fill="#e8f4ff" rx="12"/>
+        <!-- Zone A Caussade -->
+        <ellipse cx="80" cy="240" rx="65" ry="45" fill="#d6e4f0" stroke="#1a5fa8" stroke-width="2" opacity="0.85"/>
+        <text x="80" y="236" text-anchor="middle" font-size="11" font-weight="800" fill="#134d8a">ZONE A</text>
+        <text x="80" y="251" text-anchor="middle" font-size="9" fill="#134d8a">Cayrac</text>
+        <!-- Zone B Réalville / Albias -->
+        <ellipse cx="170" cy="160" rx="75" ry="50" fill="#e0f0e0" stroke="#1a6a1a" stroke-width="2" opacity="0.85"/>
+        <text x="170" y="155" text-anchor="middle" font-size="11" font-weight="800" fill="#1a6a1a">ZONE B</text>
+        <text x="170" y="170" text-anchor="middle" font-size="9" fill="#1a6a1a">Réalville · Albias</text>
+        <!-- Zone C Caussade -->
+        <ellipse cx="220" cy="75" rx="65" ry="45" fill="#FAEEDA" stroke="#854F0B" stroke-width="2" opacity="0.85"/>
+        <text x="220" y="71" text-anchor="middle" font-size="11" font-weight="800" fill="#633806">ZONE C</text>
+        <text x="220" y="86" text-anchor="middle" font-size="9" fill="#633806">Caussade</text>
+        <!-- Légende département -->
+        <rect x="10" y="10" width="120" height="22" rx="6" fill="rgba(26,95,168,0.1)"/>
+        <text x="70" y="25" text-anchor="middle" font-size="10" font-weight="700" fill="#1a5fa8">Tarn-et-Garonne (82)</text>
+      </svg>
     </div>
   </div>
-  <p style="margin-top:20px;font-size:13px;color:#888;">Les dates de collecte sont communiquées en fin de mois pour le mois suivant. Vous recevez une notification par email.</p>
 </section>
 
-<!-- CTA BAS DE PAGE -->
+<!-- CONTACT -->
+<section id="contact" class="contact-bg">
+  <div class="section-label">Une question ?</div>
+  <div class="section-title">Contactez-nous.</div>
+  <div class="contact-layout">
+    <div class="contact-info">
+      <h3>On vous répond sous 24h.</h3>
+      <p>Vous souhaitez savoir si votre adresse est couverte, en savoir plus sur le service ou simplement poser une question ? Écrivez-nous.</p>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a5fa8" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        contact@recup-verre.fr
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a5fa8" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        Toulouse et agglomération
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a5fa8" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        Réponse sous 24h ouvrées
+      </div>
+    </div>
+    <div class="contact-form" id="contactForm">
+      <div class="form-group">
+        <label class="form-label">Votre nom</label>
+        <input type="text" class="form-input" placeholder="Marie Dupont" id="cName"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-input" placeholder="marie@exemple.fr" id="cEmail"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Votre adresse (optionnel)</label>
+        <input type="text" class="form-input" placeholder="Pour savoir si vous êtes dans une zone couverte" id="cAddress"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-input" placeholder="Votre question..." id="cMessage"></textarea>
+      </div>
+      <button class="form-btn" onclick="submitForm()">Envoyer le message →</button>
+      <div class="form-success" id="formSuccess">
+        ✅ Message envoyé ! On vous répond sous 24h.
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="cta-bottom">
   <h2>Prêt à trier votre verre ?</h2>
-  <p>Commandez votre caisse bleue 40L dès aujourd'hui.<br>Livraison sous 48h, pas d'engagement.</p>
+  <p>Commandez votre caisse bleue 40L dès aujourd'hui.<br>Livraison sous 48h, sans engagement.</p>
   <a href="#" class="btn-primary" style="font-size:16px;padding:16px 36px;">Commander ma caisse — 15€</a>
 </section>
 
 <footer>
-  <strong>Récup-Verre</strong> — Verre Notre Avenir, Trions &nbsp;·&nbsp; Toulouse &nbsp;·&nbsp; contact@recup-verre.fr
+  <strong>Récup-Verre</strong> — Verre Notre Avenir, Trions &nbsp;·&nbsp; Tarn-et-Garonne (82) &nbsp;·&nbsp; contact@recup-verre.fr
 </footer>
 
+<script>
+function submitForm() {
+  const name = document.getElementById('cName').value;
+  const email = document.getElementById('cEmail').value;
+  if (!name || !email) { alert('Merci de remplir votre nom et email.'); return; }
+  document.getElementById('contactForm').querySelectorAll('input, textarea, button').forEach(el => el.style.display = 'none');
+  document.getElementById('formSuccess').style.display = 'block';
+}
+</script>
 </body>
 </html>
